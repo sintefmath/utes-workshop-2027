@@ -142,3 +142,10 @@ footer p { margin: .4rem 0; }
   nav, .actions, .button { display: none; }
   .ph, .ph-block { background: none; }
 }
+
+.banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+}
